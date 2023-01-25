@@ -5,3 +5,4 @@
 5. Convert your app into a PWA - [Vite Plugin for PWA](https://github.com/vite-pwa/vite-plugin-pwa)
 6. Add good empty UIs. (Maybe illustrations)
 7. Add another collection for storing unique expense titles that will be presented to the user as recommendations at the time of adding a new expense.
+8. Filters for basic analysis of expenditures.
