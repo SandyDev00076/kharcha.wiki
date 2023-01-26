@@ -6,3 +6,4 @@
 6. Add good empty UIs. (Maybe illustrations)
 7. Add another collection for storing unique expense titles that will be presented to the user as recommendations at the time of adding a new expense.
 8. Filters for basic analysis of expenditures.
+9. Show separators that separate Sets on the basis of months.
