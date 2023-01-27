@@ -8,3 +8,7 @@
 8. Filters for basic analysis of expenditures.
 9. ~~Show separators that separate Sets on the basis of months.~~
 10. Style changes according to Desktop resolution.
+11. Host pocketbase on Google Cloud Run.
+12. Attribute yourself as the author.
+13. Make a light themed app.
+14. Show bars in Set tiles to project an idea of expenditure.
