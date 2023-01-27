@@ -12,3 +12,4 @@
 12. Attribute yourself as the author.
 13. Make a light themed app.
 14. Show bars in Set tiles to project an idea of expenditure.
+15. Documentation.
