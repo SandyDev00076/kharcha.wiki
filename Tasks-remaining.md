@@ -15,3 +15,4 @@
 15. Documentation.
 16. Create a logo.
 17. Add a splash screen.
+18. Create a UI for description.
